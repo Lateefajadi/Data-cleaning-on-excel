@@ -1,0 +1,42 @@
+Order ID,Order Date,Customer,Region,Category,Product,Qty,Price,Amount,Status,Sales Rep,Total
+ORD-1001,1/5/2025,Adaeze Obi,Lagos,Lagos,Laptop 14,1,450000,450000,COMPLETED,Tunde,450000
+ORD-1002,5/1/2025,Ada Okafor,Abuja,Abuja,Phone Case,3,5000,15000,COMPLETED,Musa,15000
+ORD-1003,1/7/2025,Chidi Eze,Lagos,Lagos,Rice 50kg,2,38000,76000,COMPLETED,Tunde,76000
+ORD-1004,1/8/2025,Ngozi Ade,Kano,Kano,Ankara Set,1,22500,22500,PENDING,Amina,22500
+ORD-1005,1/9/2025,,Lagos,Lagos,Cooking Oil,4,4200,16800,COMPLETED,Tunde,16800
+ORD-1006,1/10/2025,Emeka Nwosu,Port Harcourt,Port Harcourt,Flight Ticket,1,180000,180000,CANCELLED,,180000
+ORD-1007,1/10/2025,Funke Balogun,Ibadan,Ibadan,Petrol 20L,1,16000,16000,COMPLETED,Musa,16000
+ORD-1008,1/12/2025,Ibrahim Sani,Kano,Kano,Dinner Pack,2,6500,13000,COMPLETED,Amina,13000
+ORD-1009,1/12/2025,Grace Ike,abuja,Abuja,First Aid Kit,1,9800,9800,COMPLETED,Tunde,9800
+ORD-1010,1/13/2025,Yusuf Bello,Lagos,Lagos,Headphones,2,35000,70000,COMPLETED,,70000
+ORD-1011,1/14/2025,Blessing Udo,Enugu,Enugu,Prepaid Credit,5,10000,50000,COMPLETED,Musa,50000
+ORD-1012,1/15/2025,Tunde Ajayi,Lagos,Lagos,Sneakers,1,65000,-65000,COMPLETED,Amina,65000
+ORD-1013,1/16/2025,Kemi Adeyemi,Ibadan,Ibadan,Sugar 10kg,3,12000,36000,COMPLETED,Musa,36000
+ORD-1014,1/17/2025,,Abuja,Abuja,Smart TV,1,320000,320000,PENDING,Tunde,320000
+ORD-1015,1/18/2025,Samuel Okoro,Enugu,Enugu,Bus Ticket,4,7500,30000,COMPLETED,Musa,30000
+ORD-1016,2/1/2025,Halima Garba,Kano,Kano,Vitamins,2,4500,9000,COMPLETED,Amina,9000
+ORD-1017,2/3/2025,Paul Ogbu,Lagos,Lagos,Lunch Box,6,3000,18000,COMPLETED,Tunde,18000
+ORD-1018,2/4/2025,Ruth Adebayo,Port Harcourt,Port Harcourt,Agbada,1,95000,95000,REFUNDED,Musa,95000
+ORD-1019,2/5/2025,Usman Abdullahi,Abuja,Abuja,Power Bank,2,12500,25000,COMPLETED,Amina,25000
+ORD-1020,2/6/2025,Chioma Eze,Lagos,Lagos,Rice 50kg,1,38000,38000,COMPLETED,Tunde,38000
+ORD-1021,2/7/2025,Ahmed Musa,Kano,Kano,Electricity Token,3,15000,45000,COMPLETED,,45000
+ORD-1022,2/8/2025,Ifeoma Nnadi,Enugu,Enugu,Petrol 20L,2,16000,32000,COMPLETED,Musa,32000
+ORD-1023,2/9/2025,David Ojo,Ibadan,Ibadan,Laptop 14,1,450000,450000,PENDING,Amina,450000
+ORD-1024,2/10/2025,Zainab Lawal,Abuja,Abuja,Pain Relief,5,1200,6000,COMPLETED,Tunde,6000
+ORD-1025,2/11/2025,Peter Chukwu,Port Harcourt,Port Harcourt,Hotel Night,2,85000,170000,COMPLETED,Musa,170000
+ORD-1026,2/12/2025,Amina Yakubu,Kano,Kano,Ankara Set,2,22500,45000,COMPLETED,Amina,45000
+ORD-1027,2/13/2025,Olu Fashola,Lagos,Lagos,Dinner Pack,4,6500,26000,COMPLETED,Tunde,26000
+ORD-1028,2/14/2025,Esther Nkem,Enugu,Enugu,Cooking Oil,2,4200,8400,COMPLETED,Musa,8400
+ORD-1029,2/15/2025,Mohammed Aliyu,Kano,Kano,Phone Case,10,5000,50000,COMPLETED,Amina,50000
+ORD-1030,2/16/2025,Joy Okeke,Lagos,Lagos,Internet Data,1,25000,25000,COMPLETED,Tunde,25000
+ORD-1031,3/1/2025,Femi Adekunle,Ibadan,Ibadan,Sneakers,1,65000,65000,COMPLETED,Musa,65000
+ORD-1032,3/2/2025,Hauwa Bala,Abuja,Abuja,First Aid Kit,1,9800,9800,COMPLETED,Amina,9800
+ORD-1033,3/3/2025,Obinna Nwafor,Port Harcourt,Port Harcourt,Headphones,1,35000,35000,COMPLETED,Tunde,35000
+ORD-1034,3/3/2025,Ada Okafor,Abuja,Abuja,Phone Case,3,5000,15000,COMPLETED,Musa,15000
+ORD-1035,3/4/2025,Sadiq Umar,Kano,Kano,Rice 50kg,3,38000,114000,COMPLETED,Amina,114000
+ORD-1036,3/5/2025,Nkechi Obasi,Lagos,Lagos,Flight Ticket,2,180000,360000,COMPLETED,Tunde,360000
+ORD-1037,3/6/2025,Seun Alabi,Ibadan,Ibadan,Dinner Pack,1,6500,6500,COMPLETED,Musa,6500
+ORD-1038,3/7/2025,Maryam Ibrahim,Enugu,Enugu,Vitamins,3,4500,13500,PENDING,Amina,13500
+ORD-1039,7/3/2025,Kingsley Anyanwu,Lagos,Lagos,Smart TV,1,320000,320000,COMPLETED,Tunde,320000
+ORD-1040,3/9/2025,Bola Tinubu-Fan,Abuja,Abuja,Agbada,1,95000,95000,COMPLETED,,95000
+,,,,,,,,,,,#VALUE!
